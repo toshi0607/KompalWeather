@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/logging v1.22.0
 	cloud.google.com/go/monitoring v1.32.1
 	cloud.google.com/go/secretmanager v1.26.0
-	cloud.google.com/go/storage v1.71.1
+	cloud.google.com/go/storage v1.72.0
 	github.com/ChimeraCoder/anaconda v2.0.0+incompatible
 	github.com/golang/protobuf v1.5.4
 	github.com/google/go-cmp v0.7.0
