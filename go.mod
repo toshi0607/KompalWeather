@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	cloud.google.com/go/logging v1.22.0
-	cloud.google.com/go/monitoring v1.32.1
+	cloud.google.com/go/monitoring v1.33.0
 	cloud.google.com/go/secretmanager v1.26.0
 	cloud.google.com/go/storage v1.71.1
 	github.com/ChimeraCoder/anaconda v2.0.0+incompatible
